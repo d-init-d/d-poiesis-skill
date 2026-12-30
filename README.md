@@ -1,5 +1,7 @@
 # D Poiesis
 
+![D Poiesis · Creativity, Voice, Constraints](https://raw.githubusercontent.com/d-init-d/d-poiesis-skill/9cee91668c250e5d8407449833a5c07d8a28b05b/docs/assets/d-poiesis-readme.png)
+
 **Tìm hướng khác bằng cách thay điều tạo ra kết quả. Giữ nguyên điều người dùng cần.**
 
 D Poiesis là một [Agent Skill](skills/d-poiesis/SKILL.md) cho lúc bí ý tưởng, bản nháp lặp lại, hoặc cần chọn giữa các phương án phụ thuộc vào những giả định khác nhau. Skill tự thu gọn với việc đơn giản, giữ giọng và định dạng người dùng yêu cầu. Không cần mạng, tài khoản dịch vụ bổ sung hay Python để đọc và dùng lõi.
