@@ -11,7 +11,8 @@ else:
     from install import payload, check_path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXTRAS = ("README.md", "docs/examples.md", "docs/hosts.md", "docs/observations.md",
+EXTRAS = ("README.md", "README.vi.md", "LICENSE",
+          "docs/examples.md", "docs/hosts.md", "docs/observations.md",
           "eval/M.txt", "eval/T.txt", "eval/de-bai.jsonl", "eval/README.md",
           "tools/install.py", "tools/prompt.py", "tools/metrics.py", "tools/package.py",
           "tests/test_release.py", "tools/compare.py", "docs/separate-sessions.md")
