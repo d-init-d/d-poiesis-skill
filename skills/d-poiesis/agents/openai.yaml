@@ -1,0 +1,4 @@
+interface:
+  display_name: "D Poiesis"
+  short_description: "Find distinct ideas and test what makes one win"
+  default_prompt: "Use $d-poiesis to find a fresh approach to this brief and deliver the best fit."
